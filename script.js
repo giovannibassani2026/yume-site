@@ -306,8 +306,14 @@ const carouselSlides = {
     },
     {
       src: 'assets/carrossel-2d/yume-2d-14-interna.jpg',
-      alt: 'YUME 2D: segundo dormitório',
+      alt: 'YUME 2D: dormitório de casal com TV',
       label: 'Imagem 14',
+      title: '2D • dormitório de casal com TV'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-15-interna.jpg',
+      alt: 'YUME 2D: segundo dormitório',
+      label: 'Imagem 15',
       title: '2D • segundo dormitório'
     }
   ]
