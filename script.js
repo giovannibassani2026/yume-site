@@ -23,13 +23,13 @@ const models = {
     ]
   },
   '1d': {
-    label: 'YUME 1D • 27m²',
+    label: 'YUME 1D • 29m²',
     title: 'Mais espaço para transformar estadia em ritual.',
     description: 'A versão com presença ampliada: um dormitório, estar e cozinha integrados para uma experiência mais confortável, íntima e memorável.',
     render: 'assets/model-suite.png',
     renderAlt: 'Render externo YUME 1D',
     plan: 'assets/cabana-completa-deck-27m.jpg',
-    planAlt: 'Planta YUME 1D 27m²',
+    planAlt: 'Planta YUME 1D 29m²',
     features: [
       'Um dormitório, com estar e cozinha integrados.',
       'Mais conforto para long stays, casal ou produto flagship.',
@@ -147,81 +147,81 @@ const carouselSlides = {
   '1d': [
     {
       src: 'assets/carrossel-suite-27m/yume-suite-01-externa.jpg',
-      alt: 'Vista externa YUME 1D 27m² 1',
+      alt: 'Vista externa YUME 1D 29m² 1',
       label: 'Imagem 01',
-      title: '1D 27m² • parte externa'
+      title: '1D 29m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-02-externa.jpg',
-      alt: 'Vista externa YUME 1D 27m² 2',
+      alt: 'Vista externa YUME 1D 29m² 2',
       label: 'Imagem 02',
-      title: '1D 27m² • parte externa'
+      title: '1D 29m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-03-externa.jpg',
-      alt: 'Vista externa YUME 1D 27m² 3',
+      alt: 'Vista externa YUME 1D 29m² 3',
       label: 'Imagem 03',
-      title: '1D 27m² • parte externa'
+      title: '1D 29m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-04-externa.jpg',
-      alt: 'Vista externa YUME 1D 27m² 4',
+      alt: 'Vista externa YUME 1D 29m² 4',
       label: 'Imagem 04',
-      title: '1D 27m² • parte externa'
+      title: '1D 29m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-05-interna.jpg',
-      alt: 'Vista externa YUME 1D 27m² 5',
+      alt: 'Vista externa YUME 1D 29m² 5',
       label: 'Imagem 05',
-      title: '1D 27m² • parte externa'
+      title: '1D 29m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-06-interna.jpg',
-      alt: 'Interior YUME 1D 27m² 2',
+      alt: 'Interior YUME 1D 29m² 2',
       label: 'Imagem 06',
-      title: '1D 27m² • interior'
+      title: '1D 29m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-07-interna.jpg',
-      alt: 'Interior YUME 1D 27m² 3',
+      alt: 'Interior YUME 1D 29m² 3',
       label: 'Imagem 07',
-      title: '1D 27m² • interior'
+      title: '1D 29m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-08-interna.jpg',
-      alt: 'Interior YUME 1D 27m² 4',
+      alt: 'Interior YUME 1D 29m² 4',
       label: 'Imagem 08',
-      title: '1D 27m² • interior'
+      title: '1D 29m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-09-interna.jpg',
-      alt: 'Interior YUME 1D 27m² 5',
+      alt: 'Interior YUME 1D 29m² 5',
       label: 'Imagem 09',
-      title: '1D 27m² • interior'
+      title: '1D 29m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-10-interna.jpg',
-      alt: 'Interior YUME 1D 27m² 6',
+      alt: 'Interior YUME 1D 29m² 6',
       label: 'Imagem 10',
-      title: '1D 27m² • interior'
+      title: '1D 29m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-11-extra.jpg',
-      alt: 'YUME 1D 27m² imagem complementar 1',
+      alt: 'YUME 1D 29m² imagem complementar 1',
       label: 'Imagem 11',
-      title: '1D 27m² • detalhes'
+      title: '1D 29m² • detalhes'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-12-extra.jpg',
-      alt: 'YUME 1D 27m² imagem complementar 2',
+      alt: 'YUME 1D 29m² imagem complementar 2',
       label: 'Imagem 12',
-      title: '1D 27m² • detalhes'
+      title: '1D 29m² • detalhes'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-13-extra.jpg',
-      alt: 'YUME 1D 27m² imagem complementar 3',
+      alt: 'YUME 1D 29m² imagem complementar 3',
       label: 'Imagem 13',
-      title: '1D 27m² • detalhes'
+      title: '1D 29m² • detalhes'
     }
   ],
   '2d': [
