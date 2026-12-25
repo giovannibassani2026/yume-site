@@ -22,18 +22,33 @@ const models = {
       'Ideal para operações com múltiplas unidades.'
     ]
   },
-  suite: {
-    label: 'YUME Suite • 27m²',
+  '1d': {
+    label: 'YUME 1D • 27m²',
     title: 'Mais espaço para transformar estadia em ritual.',
-    description: 'A versão com presença ampliada: suíte, estar e cozinha integrados para uma experiência mais confortável, íntima e memorável.',
+    description: 'A versão com presença ampliada: um dormitório, estar e cozinha integrados para uma experiência mais confortável, íntima e memorável.',
     render: 'assets/model-suite.png',
-    renderAlt: 'Render externo YUME Suite',
+    renderAlt: 'Render externo YUME 1D',
     plan: 'assets/cabana-completa-deck-27m.jpg',
-    planAlt: 'Planta YUME Suite 27m²',
+    planAlt: 'Planta YUME 1D 27m²',
     features: [
-      'Suíte com estar e cozinha integrados.',
+      'Um dormitório, com estar e cozinha integrados.',
       'Mais conforto para long stays, casal ou produto flagship.',
       'Percepção premium para tarifa e posicionamento superiores.'
+    ]
+  },
+  '2d': {
+    label: 'YUME 2D • 44m²',
+    title: 'Dois dormitórios, a mesma leveza.',
+    description: 'A maior YUME: dois dormitórios e uma sala ampla aberta para o deck, para receber família e amigos sem abrir mão de privacidade.',
+    render: 'assets/yume-2d-sala.jpg',
+    renderAlt: 'Sala integrada YUME 2D',
+    // Substituir pela planta humanizada da 2D assim que houver uma versão para web.
+    plan: 'assets/yume-2d-sala.jpg',
+    planAlt: 'Sala integrada da YUME 2D 44m²',
+    features: [
+      'Dormitório de casal e segundo dormitório com bancada de trabalho.',
+      'Estar com lareira, jantar para quatro e cozinha com lavanderia.',
+      'Deck frontal como extensão da sala, com opção de toldo.'
     ]
   }
 };
@@ -130,84 +145,170 @@ const carouselSlides = {
       title: 'Studio • interior'
     }
   ],
-  suite: [
+  '1d': [
     {
       src: 'assets/carrossel-suite-27m/yume-suite-01-externa.jpg',
-      alt: 'Vista externa YUME Suite 27m² 1',
+      alt: 'Vista externa YUME 1D 27m² 1',
       label: 'Imagem 01',
-      title: 'Suite 27m² • parte externa'
+      title: '1D 27m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-02-externa.jpg',
-      alt: 'Vista externa YUME Suite 27m² 2',
+      alt: 'Vista externa YUME 1D 27m² 2',
       label: 'Imagem 02',
-      title: 'Suite 27m² • parte externa'
+      title: '1D 27m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-03-externa.jpg',
-      alt: 'Vista externa YUME Suite 27m² 3',
+      alt: 'Vista externa YUME 1D 27m² 3',
       label: 'Imagem 03',
-      title: 'Suite 27m² • parte externa'
+      title: '1D 27m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-04-externa.jpg',
-      alt: 'Vista externa YUME Suite 27m² 4',
+      alt: 'Vista externa YUME 1D 27m² 4',
       label: 'Imagem 04',
-      title: 'Suite 27m² • parte externa'
+      title: '1D 27m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-05-interna.jpg',
-      alt: 'Vista externa YUME Suite 27m² 5',
+      alt: 'Vista externa YUME 1D 27m² 5',
       label: 'Imagem 05',
-      title: 'Suite 27m² • parte externa'
+      title: '1D 27m² • parte externa'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-06-interna.jpg',
-      alt: 'Interior YUME Suite 27m² 2',
+      alt: 'Interior YUME 1D 27m² 2',
       label: 'Imagem 06',
-      title: 'Suite 27m² • interior'
+      title: '1D 27m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-07-interna.jpg',
-      alt: 'Interior YUME Suite 27m² 3',
+      alt: 'Interior YUME 1D 27m² 3',
       label: 'Imagem 07',
-      title: 'Suite 27m² • interior'
+      title: '1D 27m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-08-interna.jpg',
-      alt: 'Interior YUME Suite 27m² 4',
+      alt: 'Interior YUME 1D 27m² 4',
       label: 'Imagem 08',
-      title: 'Suite 27m² • interior'
+      title: '1D 27m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-09-interna.jpg',
-      alt: 'Interior YUME Suite 27m² 5',
+      alt: 'Interior YUME 1D 27m² 5',
       label: 'Imagem 09',
-      title: 'Suite 27m² • interior'
+      title: '1D 27m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-10-interna.jpg',
-      alt: 'Interior YUME Suite 27m² 6',
+      alt: 'Interior YUME 1D 27m² 6',
       label: 'Imagem 10',
-      title: 'Suite 27m² • interior'
+      title: '1D 27m² • interior'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-11-extra.jpg',
-      alt: 'YUME Suite 27m² imagem complementar 1',
+      alt: 'YUME 1D 27m² imagem complementar 1',
       label: 'Imagem 11',
-      title: 'Suite 27m² • detalhes'
+      title: '1D 27m² • detalhes'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-12-extra.jpg',
-      alt: 'YUME Suite 27m² imagem complementar 2',
+      alt: 'YUME 1D 27m² imagem complementar 2',
       label: 'Imagem 12',
-      title: 'Suite 27m² • detalhes'
+      title: '1D 27m² • detalhes'
     },
     {
       src: 'assets/carrossel-suite-27m/yume-suite-13-extra.jpg',
-      alt: 'YUME Suite 27m² imagem complementar 3',
+      alt: 'YUME 1D 27m² imagem complementar 3',
       label: 'Imagem 13',
-      title: 'Suite 27m² • detalhes'
+      title: '1D 27m² • detalhes'
+    }
+  ],
+  '2d': [
+    {
+      src: 'assets/carrossel-2d/yume-2d-01-externa.jpg',
+      alt: 'Vista externa YUME 2D 1',
+      label: 'Imagem 01',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-02-externa.jpg',
+      alt: 'Vista externa YUME 2D 2',
+      label: 'Imagem 02',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-03-externa.jpg',
+      alt: 'Vista externa YUME 2D 3',
+      label: 'Imagem 03',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-04-externa.jpg',
+      alt: 'Vista externa YUME 2D 4',
+      label: 'Imagem 04',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-05-externa.jpg',
+      alt: 'Vista externa YUME 2D 5',
+      label: 'Imagem 05',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-06-externa.jpg',
+      alt: 'Vista externa YUME 2D 6',
+      label: 'Imagem 06',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-07-externa.jpg',
+      alt: 'Vista externa YUME 2D 7',
+      label: 'Imagem 07',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-08-externa.jpg',
+      alt: 'Vista externa YUME 2D 8',
+      label: 'Imagem 08',
+      title: '2D • parte externa'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-09-interna.jpg',
+      alt: 'YUME 2D: sala integrada',
+      label: 'Imagem 09',
+      title: '2D • sala integrada'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-10-interna.jpg',
+      alt: 'YUME 2D: estar e jantar',
+      label: 'Imagem 10',
+      title: '2D • estar e jantar'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-11-interna.jpg',
+      alt: 'YUME 2D: estar com lareira',
+      label: 'Imagem 11',
+      title: '2D • estar com lareira'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-12-interna.jpg',
+      alt: 'YUME 2D: cozinha e lavanderia',
+      label: 'Imagem 12',
+      title: '2D • cozinha e lavanderia'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-13-interna.jpg',
+      alt: 'YUME 2D: dormitório de casal',
+      label: 'Imagem 13',
+      title: '2D • dormitório de casal'
+    },
+    {
+      src: 'assets/carrossel-2d/yume-2d-14-interna.jpg',
+      alt: 'YUME 2D: segundo dormitório',
+      label: 'Imagem 14',
+      title: '2D • segundo dormitório'
     }
   ]
 };
