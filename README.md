@@ -15,7 +15,7 @@ Colocar na pasta `assets/`:
 - `cabana-suite-deck-22m.jpg` — planta YUME Studio 22m² / CABANA SUITE_DECK.
 - `cabana-completa-deck-27m.jpg` — planta YUME 1D 27m² / CABANA COMPLETA_DECK.
 - `carrossel-2d/` — imagens da YUME 2D 44m² / CABANA DUPLA.
-- `yume-2d-sala.jpg` — imagem provisória no lugar da planta da YUME 2D.
+- `cabana-dupla-44m.jpg` — planta YUME 2D 44m² / CABANA DUPLA.
 
 ## Rodar localmente
 

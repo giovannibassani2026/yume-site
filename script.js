@@ -40,11 +40,10 @@ const models = {
     label: 'YUME 2D • 44m²',
     title: 'Dois dormitórios, a mesma leveza.',
     description: 'A maior YUME: dois dormitórios e uma sala ampla aberta para o deck, para receber família e amigos sem abrir mão de privacidade.',
-    render: 'assets/yume-2d-sala.jpg',
-    renderAlt: 'Sala integrada YUME 2D',
-    // Substituir pela planta humanizada da 2D assim que houver uma versão para web.
-    plan: 'assets/yume-2d-sala.jpg',
-    planAlt: 'Sala integrada da YUME 2D 44m²',
+    render: 'assets/carrossel-2d/yume-2d-01-externa.jpg',
+    renderAlt: 'Render externo YUME 2D',
+    plan: 'assets/cabana-dupla-44m.jpg',
+    planAlt: 'Planta YUME 2D 44m²',
     features: [
       'Dormitório de casal e segundo dormitório com bancada de trabalho.',
       'Estar com lareira, jantar para quatro e cozinha com lavanderia.',
