@@ -375,30 +375,36 @@ function showContactStatus(message, isError = false) {
   contactStatus.classList.toggle('is-error', isError);
 }
 
+async function sendContact(fields, accessKey) {
+  const response = await fetch(contactForm.action, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ ...fields, access_key: accessKey }),
+    signal: AbortSignal.timeout(30000)
+  });
+  const result = await response.json();
+  if (!response.ok || !result.success) throw new Error(result.message);
+}
+
 contactForm?.addEventListener('submit', async event => {
   event.preventDefault();
   const button = contactForm.querySelector('button[type="submit"]');
   const buttonText = button.textContent;
+  const data = new FormData(contactForm);
+  const fields = Object.fromEntries(data);
   button.disabled = true;
   button.textContent = 'Enviando...';
   showContactStatus('');
-  try {
-    const response = await fetch(contactForm.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(Object.fromEntries(new FormData(contactForm))),
-      signal: AbortSignal.timeout(30000)
-    });
-    const result = await response.json();
-    // O FormSubmit pode responder 200 com success "false" (por exemplo, antes da ativação).
-    if (!response.ok || String(result.success) !== 'true') throw new Error(result.message);
+  const results = await Promise.allSettled(data.getAll('access_key').map(key => sendContact(fields, key)));
+  results.filter(result => result.status === 'rejected')
+    .forEach(result => console.error('Falha ao enviar o formulário:', result.reason));
+  // Basta um destinatário receber: pedir para reenviar duplicaria o contato.
+  if (results.some(result => result.status === 'fulfilled')) {
     contactForm.reset();
     showContactStatus('Recebemos seu interesse. Nossa equipe entrará em contato em breve.');
-  } catch (error) {
-    console.error('Falha ao enviar o formulário:', error);
+  } else {
     showContactStatus('Não foi possível enviar agora. Tente novamente em alguns minutos.', true);
-  } finally {
-    button.disabled = false;
-    button.textContent = buttonText;
   }
+  button.disabled = false;
+  button.textContent = buttonText;
 });
