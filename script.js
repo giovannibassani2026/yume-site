@@ -366,6 +366,41 @@ carousel?.addEventListener('keydown', event => {
 });
 showCarouselSlide(0);
 
+// Galeria: no celular as fotos passam para o lado; as marcas mostram e escolhem a foto.
+const gallery = document.querySelector('[data-gallery]');
+const galleryDots = document.querySelector('[data-gallery-dots]');
+
+if (gallery && galleryDots) {
+  const photos = [...gallery.querySelectorAll('img')];
+  const dots = photos.map((photo, index) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'gallery-dot';
+    dot.setAttribute('aria-label', `Mostrar foto ${index + 1} de ${photos.length}`);
+    dot.addEventListener('click', () => {
+      gallery.scrollTo({ left: photo.offsetLeft - photos[0].offsetLeft, behavior: 'smooth' });
+    });
+    return dot;
+  });
+  galleryDots.append(...dots);
+
+  const updateGalleryDots = () => {
+    const end = gallery.scrollWidth - gallery.clientWidth;
+    const positions = photos.map(photo => Math.min(photo.offsetLeft - photos[0].offsetLeft, end));
+    const distances = positions.map(position => Math.abs(position - gallery.scrollLeft));
+    // Em telas largas as últimas fotos cabem juntas no fim: vale a última.
+    const current = distances.lastIndexOf(Math.min(...distances));
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('active', index === current);
+      if (index === current) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+  };
+  gallery.addEventListener('scroll', updateGalleryDots, { passive: true });
+  window.addEventListener('resize', updateGalleryDots);
+  updateGalleryDots();
+}
+
 const contactForm = document.querySelector('[data-contact-form]');
 const contactStatus = document.querySelector('[data-contact-status]');
 
