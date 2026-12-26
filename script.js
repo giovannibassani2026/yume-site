@@ -386,6 +386,14 @@ async function sendContact(fields, accessKey) {
   if (!response.ok || !result.success) throw new Error(result.message);
 }
 
+// Aviso extra para a equipe. Não muda a resposta ao visitante, que depende só do Web3Forms.
+function sendNotice(fields) {
+  const url = contactForm.dataset.noticeUrl;
+  if (!url) return;
+  fetch(url, { method: 'POST', body: new URLSearchParams(fields), keepalive: true })
+    .catch(error => console.error('Falha ao avisar a equipe:', error));
+}
+
 contactForm?.addEventListener('submit', async event => {
   event.preventDefault();
   const button = contactForm.querySelector('button[type="submit"]');
@@ -395,6 +403,7 @@ contactForm?.addEventListener('submit', async event => {
   button.disabled = true;
   button.textContent = 'Enviando...';
   showContactStatus('');
+  sendNotice(fields);
   const results = await Promise.allSettled(data.getAll('access_key').map(key => sendContact(fields, key)));
   results.filter(result => result.status === 'rejected')
     .forEach(result => console.error('Falha ao enviar o formulário:', result.reason));
