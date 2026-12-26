@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=video-claro-20261225" />
+  <link rel="stylesheet" href="styles.css?v=formulario-20261226" />
 </head>
 <body>
   <header class="site-header" data-header>
@@ -160,7 +160,11 @@
         <h2>Realize seu sonho, fale agora com nossa equipe.</h2>
         <p>Conte se o seu objetivo é morar, hospedar, criar um refúgio ou operar uma coleção de módulos. A YUME retorna com o caminho ideal.</p>
       </div>
-      <form class="contact-form" name="contato-yume" action="mailto:contato@yume.com.br" method="post" enctype="text/plain">
+      <form class="contact-form" name="contato-yume" action="https://formsubmit.co/giovanni.bassani@zallpy.com" method="post" data-contact-form>
+        <input type="hidden" name="_subject" value="YUME-SE">
+        <input type="hidden" name="_cc" value="will@yume.com.br">
+        <input type="hidden" name="_template" value="table">
+        <input class="contact-trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>Nome<input name="nome" type="text" placeholder="Seu nome" required></label>
         <label>E-mail<input name="email" type="email" placeholder="voce@email.com" required></label>
         <label>WhatsApp<input name="whatsapp" type="tel" placeholder="(00) 00000-0000"></label>
@@ -173,6 +177,7 @@
         </select></label>
         <label class="full">Mensagem<textarea name="mensagem" rows="4" placeholder="Cidade, terreno, objetivo ou ideia inicial"></textarea></label>
         <button class="button primary full" type="submit">Enviar interesse</button>
+        <p class="contact-status full" role="status" data-contact-status></p>
       </form>
     </section>
   </main>
@@ -182,6 +187,6 @@
     <span>Tiny houses modulares de luxo para viver, hospedar e investir.</span>
   </footer>
 
-  <script src="script.js?v=video-claro-20261225"></script>
+  <script src="script.js?v=formulario-20261226"></script>
 </body>
 </html>
