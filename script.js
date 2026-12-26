@@ -365,3 +365,46 @@ carousel?.addEventListener('keydown', event => {
   if (event.key === 'ArrowRight') showCarouselSlide(carouselIndex + 1);
 });
 showCarouselSlide(0);
+
+const contactForm = document.querySelector('[data-contact-form]');
+const contactStatus = document.querySelector('[data-contact-status]');
+
+function showContactStatus(message, isError = false) {
+  if (!contactStatus) return;
+  contactStatus.textContent = message;
+  contactStatus.classList.toggle('is-error', isError);
+}
+
+async function sendContact(fields, accessKey) {
+  const response = await fetch(contactForm.action, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ ...fields, access_key: accessKey }),
+    signal: AbortSignal.timeout(30000)
+  });
+  const result = await response.json();
+  if (!response.ok || !result.success) throw new Error(result.message);
+}
+
+contactForm?.addEventListener('submit', async event => {
+  event.preventDefault();
+  const button = contactForm.querySelector('button[type="submit"]');
+  const buttonText = button.textContent;
+  const data = new FormData(contactForm);
+  const fields = Object.fromEntries(data);
+  button.disabled = true;
+  button.textContent = 'Enviando...';
+  showContactStatus('');
+  const results = await Promise.allSettled(data.getAll('access_key').map(key => sendContact(fields, key)));
+  results.filter(result => result.status === 'rejected')
+    .forEach(result => console.error('Falha ao enviar o formulário:', result.reason));
+  // Basta um destinatário receber: pedir para reenviar duplicaria o contato.
+  if (results.some(result => result.status === 'fulfilled')) {
+    contactForm.reset();
+    showContactStatus('Recebemos seu interesse. Nossa equipe entrará em contato em breve.');
+  } else {
+    showContactStatus('Não foi possível enviar agora. Tente novamente em alguns minutos.', true);
+  }
+  button.disabled = false;
+  button.textContent = buttonText;
+});
