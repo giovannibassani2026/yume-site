@@ -386,7 +386,8 @@ contactForm?.addEventListener('submit', async event => {
     const response = await fetch(contactForm.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(Object.fromEntries(new FormData(contactForm)))
+      body: JSON.stringify(Object.fromEntries(new FormData(contactForm))),
+      signal: AbortSignal.timeout(30000)
     });
     const result = await response.json();
     // O FormSubmit pode responder 200 com success "false" (por exemplo, antes da ativação).
