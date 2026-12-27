@@ -429,6 +429,13 @@ function sendNotice(fields) {
     .catch(error => console.error('Falha ao avisar a equipe:', error));
 }
 
+// Links com data-interest já deixam a opção escolhida no campo Interesse.
+document.querySelectorAll('[data-interest]').forEach(link => {
+  link.addEventListener('click', () => {
+    if (contactForm) contactForm.elements.interesse.value = link.dataset.interest;
+  });
+});
+
 contactForm?.addEventListener('submit', async event => {
   event.preventDefault();
   const button = contactForm.querySelector('button[type="submit"]');
