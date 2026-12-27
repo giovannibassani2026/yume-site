@@ -53,9 +53,9 @@ h3 { margin-bottom: 18px; font-size: clamp(2rem, 3.6vw, 4rem); line-height: .94;
 .button.primary { color: #fff; background: linear-gradient(135deg, var(--pink), var(--pink-deep)); box-shadow: 0 18px 42px rgba(255,27,92,.30); }
 .button.secondary { color: #fff; background: rgba(255,255,255,.09); border-color: rgba(255,27,92,.36); backdrop-filter: blur(10px); }
 
-.manifesto, .video-section, .interiors, .models, .differentials, .investment, .gallery { padding: clamp(72px,10vw,150px) clamp(20px,5vw,76px); }
-.manifesto { display: grid; grid-template-columns: 1fr .86fr; gap: clamp(28px,6vw,90px); background: var(--ivory); color: #15130f; }
-.manifesto-copy { color: var(--muted-dark); font-size: 1.12rem; line-height: 1.78; }
+.manifesto, .interiors, .models, .differentials, .investment, .gallery { padding: clamp(72px,10vw,150px) clamp(20px,5vw,76px); }
+.manifesto { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(36px,7vw,110px); align-items: center; padding-block: clamp(64px,7vw,104px); background: var(--ivory); color: #15130f; }
+.manifesto h2 { max-width: 900px; margin-bottom: 0; text-wrap: balance; }
 
 .signature { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 82vh; background: #0b0c0b; }
 .signature-image { margin: 0; min-height: 620px; }
@@ -68,10 +68,7 @@ h3 { margin-bottom: 18px; font-size: clamp(2rem, 3.6vw, 4rem); line-height: .94;
 .section-heading.narrow { max-width: 920px; }
 .section-heading.centered { text-align: center; margin-inline: auto; }
 .section-heading.centered .eyebrow { margin-inline: auto; }
-.video-section { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(36px,7vw,110px); align-items: center; padding-block: clamp(64px,7vw,104px); background: var(--ivory); color: #15130f; }
-.video-section h2 { margin-bottom: 0; text-wrap: balance; }
-.video-section .section-heading { max-width: 760px; margin-bottom: 0; }
-.video-frame { width: min(360px, 30vw); overflow: hidden; border: 1px solid var(--line-dark); border-radius: 34px; background: #151515; box-shadow: 0 24px 60px rgba(17,18,15,.22); }
+.video-frame { width: min(360px, 30vw); scroll-margin-top: 96px; overflow: hidden; border: 1px solid var(--line-dark); border-radius: 34px; background: #151515; box-shadow: 0 24px 60px rgba(17,18,15,.22); }
 .video-frame video { width: 100%; aspect-ratio: 1440 / 2582; object-fit: cover; background: #000; }
 
 .interiors { background: var(--ivory); color: #15130f; }
@@ -141,6 +138,7 @@ h3 { margin-bottom: 18px; font-size: clamp(2rem, 3.6vw, 4rem); line-height: .94;
 .investment { display: grid; grid-template-columns: .88fr 1fr; gap: clamp(30px,6vw,90px); align-items: center; background: var(--ivory); color: #15130f; }
 .investment-copy { max-width: 620px; }
 .investment-copy p { color: var(--muted-dark); line-height: 1.72; font-size: 1.08rem; }
+.investment-copy .button { margin-top: 12px; }
 .investment-image { margin: 0; width: min(100%, 520px); justify-self: end; align-self: center; overflow: hidden; border-radius: 32px; box-shadow: 0 24px 60px rgba(17,18,15,.14); }
 .investment-image img { display: block; width: 100%; height: auto; border-radius: 32px; }
 
@@ -175,7 +173,6 @@ footer span { color: var(--muted); }
   .nav.is-open { display: flex; }
   .manifesto, .signature, .interior-grid, .model-tabs, .model-stage, .investment, .contact, .contact-form { grid-template-columns: 1fr; }
   .norm { grid-template-columns: 1fr; }
-  .video-section { grid-template-columns: 1fr; }
   .video-frame { width: min(100%, 320px); margin-inline: auto; }
   .signature-image, .model-render, .interior-grid figure.wide { min-height: 460px; }
   .investment-image { width: 100%; max-width: 560px; justify-self: start; }

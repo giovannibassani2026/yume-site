@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=diferenciais-20261226" />
+  <link rel="stylesheet" href="styles.css?v=parceiro-20261227" />
 </head>
 <body>
   <header class="site-header" data-header>
@@ -52,9 +52,11 @@
         <p class="eyebrow">Manifesto YUME</p>
         <h2>Muito mais do que módulos, vendemos uma forma de chegar, ficar e pertencer.</h2>
       </div>
-      <div class="manifesto-copy">
-        <p>A YUME nasce para ocupar um espaço novo: o da tiny house como objeto de desejo. Uma arquitetura compacta, mas com presença. Minimalista, mas completa. Silenciosa, mas inesquecível.</p>
-        <p>Como uma Tesla das tiny houses, o valor está na experiência total: desenho, materiais, tecnologia construtiva, sensação de liberdade e desejo de compartilhar.</p>
+      <div class="video-frame" id="video">
+        <video controls playsinline preload="metadata" poster="assets/video-poster-vertical.jpg">
+          <source src="https://github.com/giovannibassani2026/yume-site/releases/download/video-yume-final-2026-07-22/yume-video-final-2k-9-16.mp4" type="video/mp4" />
+          Seu navegador não suporta vídeo HTML5.
+        </video>
       </div>
     </section>
 
@@ -100,36 +102,6 @@
         <figure class="model-plan">
           <img src="assets/cabana-suite-deck-22m.jpg" alt="Planta YUME Studio 22m²" data-model-plan />
         </figure>
-      </div>
-    </section>
-
-    <section class="video-section" id="video">
-      <div class="section-heading">
-        <p class="eyebrow">Por dentro do módulo</p>
-        <h2>Veja como a YUME transforma o conceito de viver.</h2>
-      </div>
-      <div class="video-frame">
-        <video controls playsinline preload="metadata" poster="assets/video-poster-vertical.jpg">
-          <source src="https://github.com/giovannibassani2026/yume-site/releases/download/video-yume-final-2026-07-22/yume-video-final-2k-9-16.mp4" type="video/mp4" />
-          Seu navegador não suporta vídeo HTML5.
-        </video>
-      </div>
-    </section>
-
-
-    <section class="signature">
-      <figure class="signature-image">
-        <img src="assets/exterior-signature.png" alt="Exterior de módulo YUME com assinatura arquitetônica" />
-      </figure>
-      <div class="signature-copy">
-        <p class="eyebrow">Arquitetura como assinatura</p>
-        <h2>Um produto que fotografa bem, hospeda bem e envelhece com elegância.</h2>
-        <div class="pill-list">
-          <span>Steel frame</span>
-          <span>Acabamento premium</span>
-          <span>Operação Airbnb</span>
-          <span>Design autoral</span>
-        </div>
       </div>
     </section>
 
@@ -216,6 +188,21 @@
       <p class="compare-note">Comparação com características comuns em modulares de entrada. Elas variam de um fabricante para outro.</p>
     </section>
 
+    <section class="signature">
+      <figure class="signature-image">
+        <img src="assets/exterior-signature.png" alt="Exterior de módulo YUME com assinatura arquitetônica" />
+      </figure>
+      <div class="signature-copy">
+        <p class="eyebrow">Arquitetura como assinatura</p>
+        <h2>Um produto que fotografa bem, hospeda bem e envelhece com elegância.</h2>
+        <div class="pill-list">
+          <span>Steel frame</span>
+          <span>Acabamento premium</span>
+          <span>Design autoral</span>
+        </div>
+      </div>
+    </section>
+
     <section class="impact">
       <p>Compacta no tamanho. Imensa na sensação.</p>
       <h2>Uma YUME é desenhada para criar desejo antes da primeira diária, visita ou noite.</h2>
@@ -223,9 +210,10 @@
 
     <section class="investment" id="investimento">
       <div class="investment-copy">
-        <p class="eyebrow">Morar, receber ou rentabilizar</p>
-        <h2>Um produto de luxo pensado também como ativo.</h2>
-        <p>Para Airbnb, pousadas boutique, terrenos de família ou projetos autorais, a YUME combina apelo visual, conforto real e uma narrativa de marca que valoriza a experiência.</p>
+        <p class="eyebrow">Seja um revendedor</p>
+        <h2>Participe do nosso programa de parceiros.</h2>
+        <p>Se você tem um escritório de arquitetura, uma empresa de engenharia ou é influenciador no mercado de construção, queremos conhecer você. Represente a YUME como revendedor na sua região e cresça junto com a gente. Todo parceiro recebe nosso kit de onboarding e treinamento para começar com segurança.</p>
+        <a class="button primary" href="#contato" data-interest="Ser um parceiro">Quero ser um parceiro</a>
       </div>
       <figure class="investment-image">
         <img src="assets/investment-miniatura-luxo.png" alt="Maquete de módulo YUME sobre mesa de projeto" />
@@ -263,11 +251,9 @@
         <label>E-mail<input name="email" type="email" placeholder="voce@email.com" required></label>
         <label>WhatsApp<input name="whatsapp" type="tel" placeholder="(00) 00000-0000"></label>
         <label>Interesse<select name="interesse">
-          <option>YUME Studio — 22m²</option>
-          <option>YUME 1D — 29m², 1 dormitório</option>
-          <option>YUME 2D — 44m², 2 dormitórios</option>
-          <option>Projeto para Airbnb</option>
-          <option>Quero entender a melhor opção</option>
+          <option>Comprar minha YUME</option>
+          <option>Ser um parceiro</option>
+          <option>Falar com nossa equipe</option>
         </select></label>
         <label class="full">Mensagem<textarea name="mensagem" rows="4" placeholder="Cidade, terreno, objetivo ou ideia inicial"></textarea></label>
         <button class="button primary full" type="submit">Enviar interesse</button>
@@ -289,6 +275,6 @@
     </a>
   </footer>
 
-  <script src="script.js?v=galeria-20261226"></script>
+  <script src="script.js?v=parceiro-20261227"></script>
 </body>
 </html>
